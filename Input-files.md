@@ -83,21 +83,21 @@ PaSSion needs an input file to start running a simulation. We can specify all so
   3. Floating point value defining the ratio of the orientational spring constant to that of the translational spring constant.
 
 * LRGSTXCLSTR -
-  Calculate the largest crystalline cluster at each dump step using the ql(i) · ql(j) order parameter. The largest cluster is calculated using the iterative depth-first search algorithm (not the recursive one). Requires BOP keyword as well, with the 7th parameter set to 1.
+  Calculate the largest crystalline cluster at each dump step using the q<sub>l(i) · q<sub>l(j) order parameter. The largest cluster is calculated using the iterative depth-first search algorithm (not the recursive one). Requires BOP keyword as well, with the 7th parameter set to 1.
   1. Integer defining value of l to use.
-  2. Floating point value defining the minimum value of q<sub>l<\sub>(i) · q<sub>l<\sub>(j) for a crystalline bond.
-  3. Floating point value defining the maximum value of q<sub>l<\sub>(i) · q<sub>l<\sub>(j) for a crystalline bond.
+  2. Floating point value defining the minimum value of q<sub>l(i) · q<sub>l(j) for a crystalline bond.
+  3. Floating point value defining the maximum value of q<sub>l(i) · q<sub>l(j) for a crystalline bond.
   4. Integer defining the minimum number of crystalline bonds a particle needs to be considered crystalline.
   5. Integer defining the maximum number of crystalline bonds a particle needs to be considered crystalline.
-  6. (optional) Floating point value defining a second minimum value of q<sub>l<\sub>(i)· q<sub>l<\sub>(j) for a crystalline bond.
-  7. (optional) Floating point value defining a second maximum value of q<sub>l<\sub>(i)· q<sub>l<\sub>(j) for a crystalline bond.
+  6. (optional) Floating point value defining a second minimum value of q<sub>l(i)· q<sub>l(j) for a crystalline bond.
+  7. (optional) Floating point value defining a second maximum value of q<sub>l(i)· q<sub>l(j) for a crystalline bond.
   8. (optional) Integer defining the minimum number of crystalline bonds, according to the first set of limits, a particle needs to be considered crystalline.
   9. (optional) Integer defining the maximum number of crystalline bonds, according to the first set of limits, a particle needs to be considered crystalline.
   10. (optional) Integer defining the minimum number of crystalline bonds, according to the second set of limits, a particle needs to be considered crystalline.
   11. (optional) Integer defining the maximum number of crystalline bonds, according to the second set of limits, a particle needs to be considered crystalline.
 
 * IPIN -
-  Perform an interface pinning calculation to compute ∆<sub>μsolid-liquid<\sub>.
+  Perform an interface pinning calculation to compute ∆<sub>μsolid-liquid.
   1. Floating point value defining the strength of the harmonic field applied to the interface.
   2. Floating point value defining the value at which the order parameter being used is to be pinned at.
   3. Floating point value defining the difference in the order parameters between the solid and liquid phases.
@@ -172,7 +172,7 @@ PaSSion needs an input file to start running a simulation. We can specify all so
   Simulate dumbbell particles interacting via a site-site generalised Lennard-Jones potential.
   1. Integer defining the number of sites, can be 2 or 3.
   2. Floating point value defining Lennard-Jones exponent.
-  3. Floating point value defining σ<sub>BB</sub>.
-  4. Floating point value defining ε<sub>BB</sub>.
-  5. (optional) Floating point value defining σ<sub>CC</sub>.
-  6. (optional) Floating point value defining ε<sub>CC</sub>.
+  3. Floating point value defining σ<sub>BB.
+  4. Floating point value defining ε<sub>BB.
+  5. (optional) Floating point value defining σ<sub>CC.
+  6. (optional) Floating point value defining ε<sub>CC.
