@@ -19,10 +19,10 @@ PaSSion needs an input file to start running a simulation. We can specify all so
   1. Integer defining the minimum l value.
   2. Integer defining the maximum l value.
   3. Integer defining the step in l value between the minimum and maximum.
-  4. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l<\sub>.
-  5. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l<\sub>.
-  6. Integer taking a value of 1 or 0 (true or false) to calculate Q<sub>l<\sub>.
-  7. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l<\sub>(i) · q<sub>l<\sub>(j).
+  4. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l.
+  5. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l.
+  6. Integer taking a value of 1 or 0 (true or false) to calculate Q<sub>l.
+  7. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l(i) · q<sub>l(j).
   8. Floating point value defining the radial cutoff to be used when identifying nearest neighbours.
 
 * CBOP -
