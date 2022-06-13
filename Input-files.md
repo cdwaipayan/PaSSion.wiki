@@ -22,7 +22,7 @@ PaSSion needs an input file to start running a simulation. We can specify all so
   4. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l.
   5. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l.
   6. Integer taking a value of 1 or 0 (true or false) to calculate Q<sub>l.
-  7. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l(i)<sub> · q<sub>l(j).
+  7. Integer taking a value of 1 or 0 (true or false) to calculate q<sub>l(i) <sub> · q<sub>l(j) <sub>.
   8. Floating point value defining the radial cutoff to be used when identifying nearest neighbours.
 
 * CBOP -
@@ -86,11 +86,11 @@ PaSSion needs an input file to start running a simulation. We can specify all so
   Calculate the largest crystalline cluster at each dump step using the q<sub>l(i) <sub> · q<sub>l(j) <sub> order parameter. The largest cluster is calculated using the iterative depth-first search algorithm (not the recursive one). Requires BOP keyword as well, with the 7th parameter set to 1.
   1. Integer defining value of l to use.
   2. Floating point value defining the minimum value of q<sub>l(i) <sub> · q<sub>l(j) <sub> for a crystalline bond.
-  3. Floating point value defining the maximum value of q<sub>l(i) · q<sub>l(j) for a crystalline bond.
+  3. Floating point value defining the maximum value of q<sub>l(i) <sub> · q<sub>l(j) <sub> for a crystalline bond.
   4. Integer defining the minimum number of crystalline bonds a particle needs to be considered crystalline.
   5. Integer defining the maximum number of crystalline bonds a particle needs to be considered crystalline.
-  6. (optional) Floating point value defining a second minimum value of q<sub>l(i)· q<sub>l(j) for a crystalline bond.
-  7. (optional) Floating point value defining a second maximum value of q<sub>l(i)· q<sub>l(j) for a crystalline bond.
+  6. (optional) Floating point value defining a second minimum value of q<sub>l(i) <sub> · q<sub>l(j) <sub> for a crystalline bond.
+  7. (optional) Floating point value defining a second maximum value of q<sub>l(i) <sub> · q<sub>l(j) <sub> for a crystalline bond.
   8. (optional) Integer defining the minimum number of crystalline bonds, according to the first set of limits, a particle needs to be considered crystalline.
   9. (optional) Integer defining the maximum number of crystalline bonds, according to the first set of limits, a particle needs to be considered crystalline.
   10. (optional) Integer defining the minimum number of crystalline bonds, according to the second set of limits, a particle needs to be considered crystalline.
