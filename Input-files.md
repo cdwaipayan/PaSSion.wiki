@@ -127,7 +127,9 @@ PaSSion needs an input file to start running a simulation. We can specify all so
   1. Floating point value defining the pressure of the system.
 
 * PRINT
-  1. Integer defining the frequency with which to dump data.
+  1. Integer defining the frequency with which to dump energy data.
+  2. Integer defining the frequency with which to dump position and orientation data. 
+
 
 * STEPS
   1. Integer defining the total number of Monte Carlo cycles.
