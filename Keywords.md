@@ -182,6 +182,7 @@ PaSSion needs an input file to start running a simulation. We can specify all so
 
 % 2D surface version - %
 * 2DSURF - Use an attractive surface on the negative z plane.
+
 This version uses a 3D box with a surface on the negative z plane. The box set-up is the same but when using the LATTICE keyword, only 1 z layer should be used. The first patch defined in using the KF keyword deals with the patch which faces the surface. 
 
 
