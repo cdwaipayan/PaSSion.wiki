@@ -139,6 +139,7 @@ PaSSion needs an input file to start running a simulation. We can specify all so
 * STEPSIZE
   1. Floating point value defining the initial translational step size.
   2. Floating point value defining the initial rotational step size.
+n.b. these values will be adjusted during the equilibration stage of the simulation to achieve an acceptance ratio of ~0.3
 
 * STEPVLM
   1. Floating point value defining the initial volume step size.
